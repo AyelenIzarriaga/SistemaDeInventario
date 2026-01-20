@@ -46,4 +46,24 @@ El proyecto sigue una estructura por capas:
 ## 📌 Endpoints
 
 ### 📦 Productos
+---
+
+## 🛣️ Roadmap / Evolución del proyecto
+
+Este proyecto continuará evolucionando con nuevas funcionalidades y mejoras técnicas:
+
+- Integración con **Spring Data JPA**.
+- Persistencia en **MySQL**.
+- Testing unitario con **JUnit y Mockito**.
+- Endpoints de métricas:
+  - Productos más vendidos.
+  - Productos con bajo stock.
+- Alertas de productos próximos a vencer.
+- Control de stock mínimo.
+- Paginación y filtros.
+- Manejo de excepciones global.
+- DTOs de respuesta.
+- Autenticación básica por roles.
+
+El objetivo es convertir este sistema en una API más robusta, cercana a un entorno productivo real.
 
